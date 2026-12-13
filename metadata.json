@@ -1,0 +1,6 @@
+{
+  "name": "Como 1907 Tembus #3 Liga Champions",
+  "description": "Generator video animasi 2D vertikal 9:16 (1080x1920, 60 FPS) bergaya motion graphics sport/neon modern menggunakan HTML5 Canvas, GSAP, dan Web Audio API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
